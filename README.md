@@ -1,4 +1,4 @@
-Kousalya Naidu
+# Kousalya Naidu
 
 Principal Product Manager — Security Analytics, CTI & Agentic SOC. 15+ years in cybersecurity (Anomali, ArcSight), 24+ in technology. Engineer-turned-PM.
 
