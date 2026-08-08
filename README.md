@@ -8,8 +8,8 @@ I've twice taken a security product into an undefined market shift and shipped i
 
 Side projects where I get hands-on with the same problems I've spent 15 years scoping as a PM — agentic workflows for SOC alert triage, and tooling for connecting the systems PMs and support teams live in every day.
 
-* [AgenticSOCAlertTriage-v2](https://github.com/kousalya-pm/AgenticSOCAlertTriage-v2) — prototype for AI-assisted alert triage in a SOC workflow.
-* [connector-command-center](https://github.com/kousalya-pm/connector-command-center) — tooling for managing system connectors/integrations.
+* [Agentic Alert Triage](https://github.com/kousalya-pm/AgenticSOCAlertTriage-v2) — prototype for AI-assisted alert triage in a SOC workflow.
+* [Connector Command Center](https://github.com/kousalya-pm/connector-command-center) — tooling for managing system connectors/integrations.
 
 ## Background
 
